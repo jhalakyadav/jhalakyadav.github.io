@@ -24,6 +24,20 @@
     --border: #333;
 }
 
+.top-banner {
+    max-width: 1160px;
+    margin: 0 auto 20px;
+    background:
+        linear-gradient(var(--notice-bg), var(--notice-bg)),
+        var(--card-bg);
+    border: 1px solid var(--notice-border);
+    color: var(--notice-text);
+    border-radius: 20px;
+    padding: 24px 40px;
+    font-size: 30px;
+    font-weight: 600;
+}
+
 body {
     margin: 0;
     font-family: 'Inter', Arial, sans-serif;
